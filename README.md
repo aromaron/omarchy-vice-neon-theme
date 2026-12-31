@@ -1,5 +1,7 @@
 # Vice Neon
 
+[![Listed on Omarchy Theme Marketplace](https://themes.omarchy.org/badge-logo.svg)](https://themes.omarchy.org/themes/vice-neon)
+
 A dark violet [Omarchy](https://omarchy.org) theme with a hot pink accent and cyan highlights,
 made for late-night hacking under neon signs.
 
